@@ -1,0 +1,63 @@
+name: Deploy to Cloudflare Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: cloudflare-pages-production
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    env:
+      PAGES_PROJECT: wawa-new13
+      PUBLIC_HOST: xn--9l4b2jy4h4wan0chw4b.com
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6
+        with:
+          node-version: '24'
+      - name: Build public site
+        run: node favicon-build.mjs && node branch-thumbnail-build.mjs && node search-discovery-build.mjs && node content-evidence-build.mjs && node kakao-directions-build.mjs && node search-content-build.mjs
+      - name: Prepare and verify Pages release
+        run: python3 .github/cloudflare-pages/prepare-release.py "$PUBLIC_HOST" "$PAGES_PROJECT"
+      - name: Deploy production
+        env:
+          CLOUDFLARE_ACCOUNT_ID: de8f1e13a5ca59a2e87d8f1ee0dc532a
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_PAGES_API_TOKEN }}
+          WRANGLER_SEND_METRICS: 'false'
+        run: |
+          if [ -z "$CLOUDFLARE_API_TOKEN" ]; then
+            echo "::error::CLOUDFLARE_PAGES_API_TOKEN is missing from Actions secrets."
+            exit 1
+          fi
+          npx --yes wrangler@4.170.0 pages deploy .public-release \
+            --project-name "$PAGES_PROJECT" --branch main \
+            --commit-hash "$GITHUB_SHA" --commit-dirty=false \
+            --commit-message "Deploy GitHub ${GITHUB_SHA:0:12}"
+      - name: Verify the operating domain
+        run: |
+          live="$(mktemp)"
+          trap 'rm -f "$live"' EXIT
+          for attempt in {1..12}; do
+            if curl --fail --silent --show-error --max-time 12 \
+              -H "Accept-Encoding: identity" \
+              "https://$PUBLIC_HOST/" -o "$live" &&
+              cmp -s .public-release/index.html "$live"; then
+              echo "The operating domain is serving this build."
+              exit 0
+            fi
+            sleep 8
+          done
+          echo "::error::Could not verify the deployed home page at $PUBLIC_HOST."
+          exit 1
