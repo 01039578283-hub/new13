@@ -193,4 +193,5 @@ def run(output,host):
   f.write_bytes(after.encode('utf8'));changed[p]=1
  assert set(plan['answers'])<=changed.keys()
  print('Verified additional branch guidance',len(changed),len(plan['answers']))
- return set(changed)
+ from inquiry_advice import install
+ return set(changed) | install(output,paths)
