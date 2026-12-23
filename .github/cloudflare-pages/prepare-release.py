@@ -207,6 +207,8 @@ def main():
         raise ValueError("The release exceeds the Cloudflare Pages Free size limits.")
     from local_note import publish_local
     publish_local(output, host)
+    from local_facts import publish as publish_facts
+    publish_facts(output, host)
     print(f"Verified {urls:,} sitemap URLs and {len(assets):,} release files.")
 
 
