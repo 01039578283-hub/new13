@@ -167,6 +167,8 @@ def apply(i,p,src,plan):
   s=s.replace('하계점 · 서울 노원구 노원로 257 4층 401호. 하계중학교 바로 옆에 있습니다.', '하계점은 하계중학교 옆, 혜성여고 건너편 건물의 4층 안쪽에 있습니다.')
   s=s.replace('실제 수강 가능 여부와 시간표, 교습비는 지점 상담에서 확인해 주세요.','수강 일정과 최종 교습비는 지점에 문의하세요.')
   s=insert(i,s,plan['answers'][p])
+  from parent_inquiry import add
+  s=add(s,p)
  return s
 def run(output,host):
  plan=json.loads(Path(__file__).with_name('visit.json').read_text('utf8'))
