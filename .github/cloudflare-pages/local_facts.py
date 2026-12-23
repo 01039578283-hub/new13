@@ -295,6 +295,8 @@ def publish(output,host):
             assert len(updated.encode())<25*1024**2
             file.write_bytes(updated.encode('utf8'));changes.add(path)
     assert changes
+    from visit import run as branch_questions
+    changes.update(branch_questions(output,host))
     result=dates(raw,changes,plan['day'])
     assert [u.text for u in ET.fromstring(result).findall('{*}url/{*}loc')]==urls
     xml.write_bytes(result.encode('utf8'))
