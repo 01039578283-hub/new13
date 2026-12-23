@@ -28,7 +28,7 @@ SHORT = {
  '학습 중점과 확인 과제를 읽고 학생의 학교 범위와 현재 이해에 맞게 계획해 보세요.':'학교 진도와 맞는 과제에서 혼자 풀기 어려운 부분을 찾으세요.',
  '학습 순서와 확인 과제, 기초·표준·심화 예시를 살펴보고 학교 진도와 상담 질문에 연결해 보세요.':'기초·표준·심화 예시 중 학교 진도에 맞는 과제를 고르세요.',
  '학습 예시와 지점의 개설 수업은 다를 수 있으므로 수강 조건도 함께 확인하세요.':'학습 예시는 실제 개설 과정과 다를 수 있습니다.',
- '실제 반 편성·모집 여부·수업 시간은 상담에서 확인해 주세요.':'반 편성과 모집 일정은 지점에 문의하세요.',
+ '실제 반 편성·모집 여부·수업 시간은 상담에서 확인해 주세요.':'반 편성과 모집 일정, 수업 시간은 지점에 문의하세요.',
  '표의 학년 범위는 과목마다 다릅니다. 표시가 없는 학년을 자동으로 수강 가능하다고 해석하지 말고, 위 별도 조건도 함께 확인하세요.':'학년과 수강 조건은 과목마다 다릅니다. 표에 없는 학년은 별도 문의가 필요합니다.',
  '지점 직통 전화가 아닌 공통 상담 번호입니다. 방문 시간과 현재 수강 조건은 상담에서 확인해 주세요.':'공통 상담 번호입니다. 지점명과 희망 방문 시간을 알려 주세요.',
  '안내에 없는 학년은 수강 가능 여부를 확인해 주세요. 아래 학년은 현재 모집 중인 시간표를 뜻하지 않습니다.':'안내 학년과 현재 모집은 다를 수 있습니다. 표에 없는 학년은 지점에 문의하세요.',
@@ -36,13 +36,13 @@ SHORT = {
  '담당 과목·학년·시간표와 방문 주소는 지점 상담에서 확인해 주세요.':'담당 과목과 학년별 시간표는 변동될 수 있습니다.',
 }
 FOCUS={
- '하계점':'하계중학교 옆 건물 4층 401호입니다. 중1~중3 영어와 수학을 안내합니다.',
+ '하계점':'하계중학교 바로 옆에 있습니다. 중1~중3은 영어와 수학을 안내합니다.',
  '명일점':'중1~중3은 국어·영어·수학 모두 안내 대상입니다. 세 과목의 수업 요일은 개별 상담이 필요합니다.',
  '상현점':'고등 수학 안내 대상은 고1·고2입니다. 고3 과정은 별도 문의가 필요합니다.',
  '청라점':'중1~중3 국어·영어·수학을 안내합니다. 희망 과목과 요일을 각각 적어 주세요.',
  '갈매점':'고등 수학은 고1~고3이 안내 대상입니다. 학교 시험과 모의고사에서 막힌 문제를 하나씩 골라 오세요.',
- '송파위례점':'서울 송파구 아이온스퀘어 지점입니다. 초등 영어·수학 안내 범위는 초4~초6입니다.',
- '위례점':'성남시 수정구 중앙타워 지점입니다. 초등 영어·수학 안내 범위는 초3~초6입니다.',
+ '송파위례점':'초등 영어·수학 안내 범위는 초4~초6입니다. 성남 위례점과 학년 범위가 다릅니다.',
+ '위례점':'초등 영어·수학은 초3~초6을 안내합니다. 서울 송파위례점과 시작 학년이 다릅니다.',
 }
 # Advice covers a student's preparation, not a timetable or a claim about an individual school.
 STUDY={
@@ -211,6 +211,11 @@ def revise(s,path,plan):
         dest=plan['links'][branch]
         if dest!=path and not any(unquote(v.split('#')[0])==dest for v in LINK.findall(main)):
             anchor='<a href="'+escape(dest,quote=True)+'" style="display:inline-block;padding:7px 0;color:inherit;text-decoration:underline">'+escape(branch+' · '+label(dest,branch))+' →</a>'
+    if branch=='하계점' and '4층' not in addr:addr=addr.replace('401호','4층 401호')
+    public_name=branch
+    if sample or hub:
+        verified_name=re.search(r'와와학습코칭(?:센터|학원)\s?'+re.escape(branch),s)
+        if verified_name:public_name=verified_name[0]
     g=grades(row,path)
     if not focus and not g and not hub:return finish(s[:si]+main+s[ei:])
     h=re.search(r'</h1\s*>',main)
@@ -219,21 +224,22 @@ def revise(s,path,plan):
     first=next((m for m in ADMIT.finditer(intro)if not re.search('kicker|eyebrow|number|date|stamp|media-|fee-|ls-condition|^<p[^>]*(?:notice|warning)',m[1]) and len(m[2])>=27),None)
     info=''
     if hub and focus:
-        info=branch+' · '+addr+'. '+FOCUS[branch]
+        info=public_name+' · '+addr+'. '+FOCUS[branch]
         if site in (1,2,3,5,7,8,10,11,13,14,15) and branch not in ('위례점','송파위례점'):info+=' '+ANGLE[site]
     elif alt and branch in STUDY:
         info=study_task(site,branch,path)
     elif sub and g and (sample or (site not in (3,5,10) and first and ('확인' in first[2] or '상담' in first[2]))):
-        info=branch+'의 안내 학년은 '+g+'입니다. 방문 위치는 '+addr+'입니다.'
-        if branch=='하계점':info=branch+'은 하계중학교 옆 '+addr+'에 있습니다. 안내 범위는 '+g+'입니다.'
-        if branch=='위례점':info='성남 위례점 · '+addr+' · '+g
+        info=public_name+' · '+g+' · '+addr
+        if branch=='하계점':info=public_name+' · '+g+' · 하계중학교 옆 '+addr
+        if branch=='위례점':info=public_name+' · '+g+' · '+addr
     elif sub and sample:
-        info=branch+' · '+addr+'. '+FOCUS[branch]
+        info=public_name+' · '+addr+'. '+FOCUS[branch]
     elif hub and first and not teacher and '확인' in first[2] and '주소' not in first[2] and len(first[2])<100:
         info=branch+' 방문 위치는 '+addr+'입니다.'
     elif sample and site==9:info=branch+' · '+addr+'. '+ANGLE[9]
-    elif sample:info=branch+' · '+addr+'. '+FOCUS[branch]
-    if sample and site in (0,4,6,9,12) and not info.endswith(ANGLE[site]):info+=' '+ANGLE[site]
+    elif sample:info=public_name+' · '+addr+'. '+FOCUS[branch]
+    if sample and info and info[-1] not in '.?!':info+='.'
+    if sample and not alt and site not in (1,10,15) and not info.endswith(ANGLE[site]):info+=' '+ANGLE[site]
     if not info and not anchor:return finish(s[:si]+main+s[ei:])
     if first and first.start()<450 and not re.search(r'<(?:img|a |section|nav|dl|button|table|picture|aside|h2)\b',intro[:first.start()]):
         before=first[2].strip();ok=not teacher and not re.search(r'미기재|모집하지|문의가 필요|미개설|제한|불가|수강 불|안내되지|모집 중단|오류|주소가 다|변경 예정|교습비는',before)
@@ -245,9 +251,9 @@ def revise(s,path,plan):
         if ok and info and (hub or sub or alt) and not any(z in first[1] for z in ('availability','teacher-','fee','course-note','condition')):
             body=escape(info)
             if hub and site in (1,4,12) and len(before)<190 and '과목별' not in before and branch not in before:body+=' '+before
-            if branch=='상현점' and g and '고' in g and '고3' not in g:body+=' 고3 과정은 지점에 별도로 문의하세요.'
-            if site==1 and branch=='명일점' and '국영수'in path and '중등'in path:body+=' 수행평가 제출일을 나란히 적고 복습 일정을 정해 보세요.'
-            if site==15 and branch=='갈매점' and '고1'in path:body+=' 처음 식을 세운 이유를 한 줄로 적은 고1 답안을 지참하세요.'
+            if branch=='상현점' and g and '고' in g and '고3' not in g and '고3'not in body:body+=('' if body.endswith('.') else '.')+' 고3 과정은 지점에 별도로 문의하세요.'
+            if site==1 and sample and branch=='명일점' and '국영수'in path and '중등'in path:body+=' 수행평가 제출일을 나란히 적고 복습 일정을 정해 보세요.'
+            if site==15 and sample and branch=='갈매점' and '고1'in path:body+=' 처음 식을 세운 이유를 한 줄로 적은 고1 답안을 지참하세요.'
             repl=first[1][:-1]+' data-center-facts="lead">'+body+('<br>'+anchor if anchor else '')+'</p>'
             u=h.end()+first.start();v=h.end()+first.end()
             main=main[:u]+repl+main[v:];changed=True
