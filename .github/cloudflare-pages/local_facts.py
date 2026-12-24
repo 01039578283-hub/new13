@@ -301,6 +301,9 @@ def publish(output,host):
     from route_guide import publish as connect
     guides=connect(output,paths)
     result=dates(result,guides,'2026-12-24')
+    from family_answers import publish as family_answers
+    reviewed=family_answers(output,paths)
+    result=dates(result,reviewed,'2026-12-24')
     assert [u.text for u in ET.fromstring(result).findall('{*}url/{*}loc')]==urls
     xml.write_bytes(result.encode('utf8'))
     print('Local facts reviewed',len(paths),'edited',len(changes))
