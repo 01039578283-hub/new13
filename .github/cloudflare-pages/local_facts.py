@@ -298,6 +298,9 @@ def publish(output,host):
     from visit import run as branch_questions
     changes.update(branch_questions(output,host))
     result=dates(raw,changes,plan['day'])
+    from route_guide import publish as connect
+    guides=connect(output,paths)
+    result=dates(result,guides,'2026-12-24')
     assert [u.text for u in ET.fromstring(result).findall('{*}url/{*}loc')]==urls
     xml.write_bytes(result.encode('utf8'))
     print('Local facts reviewed',len(paths),'edited',len(changes))
