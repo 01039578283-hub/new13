@@ -79,7 +79,9 @@ class Register:
 
 def publish(output):
     from local_facts import dates
+    from family_focus import Focus
     config=Register()
+    focus=Focus()
     files=[output/'sitemap.xml',*sorted((output/'sitemaps').glob('*.xml'))]
     paths=set(config.info['routes'])
     urls={unquote(urlsplit(el.text).path) for el in ET.fromstring(files[0].read_bytes()).findall('{*}url/{*}loc')}
@@ -89,7 +91,7 @@ def publish(output):
         file=output/path.lstrip('/')/'index.html'
         raw=file.read_bytes().decode('utf8')
         revised,_=config.revise(path,raw)
-        file.write_bytes(revised.encode())
+        file.write_bytes(focus.apply(path,revised).encode())
     for f in files:
         raw=f.read_bytes().decode('utf8')
         new=dates(raw,paths,'2026-12-28')
