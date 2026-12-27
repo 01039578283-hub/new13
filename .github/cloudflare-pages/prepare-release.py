@@ -211,6 +211,8 @@ def main():
     publish_facts(output, host)
     from lesson_route import publish as publish_choices
     publish_choices(output)
+    from grade_answer import publish as publish_grades
+    publish_grades(output)
     print(f"Verified {urls:,} sitemap URLs and {len(assets):,} release files.")
 
 
