@@ -1,0 +1,1991 @@
+{
+  "/지점안내/충남/두정점/": {
+    "name": "두정점",
+    "note": "",
+    "road": "봉정로 382",
+    "lot": "두정동 1620",
+    "source": "https://www.wawacenter.com/center/238",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/37483523",
+      "https://place.map.kakao.com/27443157"
+    ]
+  },
+  "/지점안내/경기/호매실점/": {
+    "name": "호매실점",
+    "note": "",
+    "road": "금곡로 116",
+    "lot": "금곡동 1085-4",
+    "source": "https://www.wawacenter.com/center/351",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/1089854924",
+      "https://place.map.kakao.com/1093632125"
+    ]
+  },
+  "/지점안내/대전/도안점/": {
+    "name": "도안점",
+    "note": "",
+    "road": "동서대로 692",
+    "lot": "도안동 853",
+    "source": "https://www.wawacenter.com/center/414",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/1872561128",
+      "https://place.map.kakao.com/1022658510"
+    ]
+  },
+  "/지점안내/경기/별내점/": {
+    "name": "별내점",
+    "note": "",
+    "road": "순화궁로 349",
+    "lot": "별내동 931-2",
+    "source": "https://www.wawacenter.com/center/390",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/1005319502",
+      "https://place.map.kakao.com/721331640"
+    ]
+  },
+  "/지점안내/울산/삼산점/": {
+    "name": "삼산점",
+    "note": "",
+    "road": "돋질로 300",
+    "lot": "삼산동 1546-12",
+    "source": "https://www.wawacenter.com/center/329",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/1737119493",
+      "https://place.map.kakao.com/375901890"
+    ]
+  },
+  "/지점안내/인천/송도점/": {
+    "name": "송도점",
+    "note": "",
+    "road": "해돋이로 165",
+    "lot": "송도동 22-4",
+    "source": "https://www.wawacenter.com/center/363",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/1481612343",
+      "https://place.map.kakao.com/453874369"
+    ]
+  },
+  "/지점안내/경기/흥덕점/": {
+    "name": "흥덕점",
+    "note": "",
+    "road": "흥덕2로 85",
+    "lot": "영덕동 986-8",
+    "source": "https://www.wawacenter.com/center/433",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/1459379480",
+      "https://place.map.kakao.com/2049492157"
+    ]
+  },
+  "/지점안내/경기/원흥점/": {
+    "name": "원흥점",
+    "note": "",
+    "road": "권율대로 672",
+    "lot": "원흥동 627",
+    "source": "https://www.wawacenter.com/center/425",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/1023390788",
+      "https://place.map.kakao.com/210184604"
+    ]
+  },
+  "/지점안내/경기/수진점/": {
+    "name": "수진점",
+    "note": "",
+    "road": "원터로 95",
+    "lot": "성남동 2577",
+    "source": "https://www.wawacenter.com/center/455",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/1161123898",
+      "https://place.map.kakao.com/1730515151"
+    ]
+  },
+  "/지점안내/부산/좌동점/": {
+    "name": "좌동점",
+    "note": "",
+    "road": "좌동로 88",
+    "lot": "좌동 1461-1",
+    "source": "https://www.wawacenter.com/center/225",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/37471300",
+      "https://place.map.kakao.com/27443072"
+    ]
+  },
+  "/지점안내/광주/선운점/": {
+    "name": "선운점",
+    "note": "토요일 상담을 원하시면 출발 전에 상담 가능한 시각과 수업 시작 시각을 따로 확인해 주세요.",
+    "road": "선운로20번길 55-1",
+    "lot": "선암동 577",
+    "source": "https://www.wawacenter.com/center/496",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/1243559177",
+      "https://place.map.kakao.com/1895557260"
+    ]
+  },
+  "/지점안내/경기/중동점/": {
+    "name": "중동점",
+    "note": "",
+    "road": "길주로 191",
+    "lot": "중동 1033-1",
+    "source": "https://www.wawacenter.com/center/267",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/37746344",
+      "https://place.map.kakao.com/1704940832"
+    ]
+  },
+  "/지점안내/경기/옥길점/": {
+    "name": "옥길점",
+    "note": "",
+    "road": "옥길로 116",
+    "lot": "옥길동 745-1",
+    "source": "https://www.wawacenter.com/center/413",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/1639721369",
+      "https://place.map.kakao.com/1022706406"
+    ]
+  },
+  "/지점안내/충남/당진중앙점/": {
+    "name": "당진중앙점",
+    "note": "",
+    "road": "당진중앙2로 211-5",
+    "lot": "읍내동 255-6",
+    "source": "https://www.wawacenter.com/center/397",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/1286385195",
+      "https://place.map.kakao.com/1789732895"
+    ]
+  },
+  "/지점안내/서울/송파위례점/": {
+    "name": "송파위례점",
+    "note": "",
+    "road": "위례광장로 188",
+    "lot": "장지동 881",
+    "source": "https://www.wawacenter.com/center/498",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/1283844241",
+      "https://place.map.kakao.com/452296046"
+    ]
+  },
+  "/지점안내/경기/서수원점/": {
+    "name": "서수원점",
+    "note": "",
+    "road": "호매실로104번길 90",
+    "lot": "호매실동 1400",
+    "source": "https://www.wawacenter.com/center/382",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/1184248019",
+      "https://place.map.kakao.com/1117800225"
+    ]
+  },
+  "/지점안내/경기/동탄목동점/": {
+    "name": "동탄목동점",
+    "note": "방문할 요일과 도착 예정 시각을 알려 주세요. 상담 가능한 시간과 실제 수업 시간은 다를 수 있습니다.",
+    "road": "동탄신리천로 408",
+    "lot": "목동 496-4",
+    "source": "https://www.wawacenter.com/center/493",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/1246772956",
+      "https://place.map.kakao.com/1435186369"
+    ]
+  },
+  "/지점안내/서울/돈암점/": {
+    "name": "돈암점",
+    "note": "",
+    "road": "동소문로 190",
+    "lot": "돈암동 19-98",
+    "source": "https://www.wawacenter.com/center/320",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/1710301812",
+      "https://place.map.kakao.com/347878745"
+    ]
+  },
+  "/지점안내/경기/신중동점/": {
+    "name": "신중동점",
+    "note": "",
+    "road": "조마루로291번길 25",
+    "lot": "중동 1129-1",
+    "source": "https://www.wawacenter.com/center/367",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/1343093271",
+      "https://place.map.kakao.com/1399912832"
+    ]
+  },
+  "/지점안내/서울/마포2호점/": {
+    "name": "마포2호점",
+    "note": "마포점으로 검색되는 곳도 있어요. 방문 상담 장소가 토정로 252 승지빌딩 3층인지 확인해 주세요."
+  },
+  "/지점안내/경기/미금점/": {
+    "name": "미금점",
+    "note": "카카오맵에서는 ‘와와학습코칭학원 금곡점’으로 표시됩니다. 돌마로 87 골드프라자 402호를 확인하세요.",
+    "road": "돌마로 87",
+    "lot": "금곡동 151",
+    "source": "https://www.wawacenter.com/center/266",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/37746336",
+      "https://place.map.kakao.com/671765673"
+    ],
+    "alias": "와와학습코칭학원 금곡점"
+  },
+  "/지점안내/경북/양덕점/": {
+    "name": "양덕점",
+    "note": "",
+    "road": "천마로 66",
+    "lot": "양덕동 1394",
+    "source": "https://www.wawacenter.com/center/451",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/1272718459",
+      "https://place.map.kakao.com/1687173683"
+    ]
+  },
+  "/지점안내/전북/서신점/": {
+    "name": "서신점",
+    "note": "",
+    "road": "서신로 5",
+    "lot": "서신동 855-2",
+    "source": "https://www.wawacenter.com/center/242",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/37746355",
+      "https://place.map.kakao.com/1849837899"
+    ]
+  },
+  "/지점안내/서울/마포점/": {
+    "name": "마포점",
+    "note": "방문 상담을 신청할 때 마포점과 마포2호점 중 어디에서 상담하는지, 방문할 주소와 함께 확인해 주세요."
+  },
+  "/지점안내/서울/동소문점/": {
+    "name": "동소문점",
+    "note": "",
+    "road": "아리랑로7길 5",
+    "lot": "동소문동7가 110-1",
+    "source": "https://www.wawacenter.com/center/318",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/1927503812",
+      "https://place.map.kakao.com/442772950"
+    ]
+  },
+  "/지점안내/경기/주엽점/": {
+    "name": "주엽점",
+    "note": "주엽점 선생님을 만나려면 상담 장소가 주화로 88 효림빌딩 502호인지 먼저 확인하세요."
+  },
+  "/지점안내/경기/위례점/": {
+    "name": "위례점",
+    "note": "",
+    "road": "위례광장로 300",
+    "lot": "창곡동 509",
+    "source": "https://www.wawacenter.com/center/354",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/1486753446",
+      "https://place.map.kakao.com/1172471470"
+    ]
+  },
+  "/지점안내/인천/구월점/": {
+    "name": "구월점",
+    "note": "토요일 상담을 원하시면 출발 전에 상담 가능한 시각과 수업 시작 시각을 따로 확인해 주세요.",
+    "road": "선수촌공원로23번길 6-29",
+    "lot": "구월동 1533-1",
+    "source": "https://www.wawacenter.com/center/502",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/1048665908",
+      "https://place.map.kakao.com/1071352585"
+    ]
+  },
+  "/지점안내/대구/수성2가점/": {
+    "name": "수성2가점",
+    "note": "",
+    "road": "명덕로 404",
+    "lot": "수성동2가 260-1",
+    "source": "https://www.wawacenter.com/center/495",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/1267092100",
+      "https://place.map.kakao.com/724763572"
+    ]
+  },
+  "/지점안내/경기/교하점/": {
+    "name": "교하점",
+    "note": "토요일 상담을 원하시면 출발 전에 상담 가능한 시각과 수업 시작 시각을 따로 확인해 주세요.",
+    "road": "청석로 272",
+    "lot": "동패동 1695-2",
+    "source": "https://www.wawacenter.com/center/499",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/1148989359",
+      "https://place.map.kakao.com/855333639"
+    ]
+  },
+  "/지점안내/충남/탕정점/": {
+    "name": "탕정점",
+    "note": "",
+    "road": "한들물빛5로 5",
+    "lot": "매곡리 1220",
+    "source": "https://www.wawacenter.com/center/516",
+    "places": [
+      "https://map.naver.com/p/search/%EB%AA%A8%EB%91%90%EC%98%A4%EB%A6%84%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%ED%95%99%EC%9B%90/place/2053463281",
+      "https://place.map.kakao.com/34642332"
+    ]
+  },
+  "/지점안내/서울/명일점/": {
+    "name": "명일점",
+    "note": "",
+    "road": "양재대로 1606",
+    "lot": "명일동 334-17",
+    "source": "https://www.wawacenter.com/center/42",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/1218706461",
+      "https://place.map.kakao.com/1583539760"
+    ]
+  },
+  "/지점안내/서울/종암점/": {
+    "name": "종암점",
+    "note": "",
+    "road": "종암로27길 13",
+    "lot": "종암동 80-1",
+    "source": "https://www.wawacenter.com/center/374",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/1598900412",
+      "https://place.map.kakao.com/1936427544"
+    ]
+  },
+  "/지점안내/부산/사직점/": {
+    "name": "사직점",
+    "note": "",
+    "road": "사직로 80",
+    "lot": "사직동 1017",
+    "source": "https://www.wawacenter.com/center/462",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/1176178006",
+      "https://place.map.kakao.com/856102642"
+    ]
+  },
+  "/지점안내/경기/위례창곡점/": {
+    "name": "위례창곡점",
+    "note": "",
+    "road": "위례동로 141",
+    "lot": "창곡동 513-2",
+    "source": "https://www.wawacenter.com/center/435",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/1269072375",
+      "https://place.map.kakao.com/1709637639"
+    ]
+  },
+  "/지점안내/경기/운정중앙점/": {
+    "name": "운정중앙점",
+    "note": "",
+    "road": "양지로 131",
+    "lot": "동패동 2125-3",
+    "source": "https://www.wawacenter.com/center/522",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/2066492326",
+      "https://place.map.kakao.com/311360576"
+    ]
+  },
+  "/지점안내/광주/수완점/": {
+    "name": "수완점",
+    "note": "",
+    "road": "임방울대로 310",
+    "lot": "수완동 1484",
+    "source": "https://www.wawacenter.com/center/339",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/1018680490",
+      "https://place.map.kakao.com/186852711"
+    ]
+  },
+  "/지점안내/서울/신방화점/": {
+    "name": "신방화점",
+    "note": "",
+    "road": "방화대로 294",
+    "lot": "마곡동 739-1",
+    "source": "https://www.wawacenter.com/center/396",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/1416773256",
+      "https://place.map.kakao.com/1812195715"
+    ]
+  },
+  "/지점안내/광주/첨단점/": {
+    "name": "첨단점",
+    "note": "",
+    "road": "월계로 191",
+    "lot": "월계동 892-5",
+    "source": "https://www.wawacenter.com/center/448",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/1736107914",
+      "https://place.map.kakao.com/641036468"
+    ]
+  },
+  "/지점안내/울산/남외점/": {
+    "name": "남외점",
+    "note": "",
+    "road": "남외3길 15",
+    "lot": "남외동 506-3",
+    "source": "https://www.wawacenter.com/center/441",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/1951147109",
+      "https://place.map.kakao.com/1708980336"
+    ]
+  },
+  "/지점안내/경기/영천점/": {
+    "name": "영천점",
+    "note": "",
+    "road": "동탄순환대로 704",
+    "lot": "영천동 681-3",
+    "source": "https://www.wawacenter.com/center/274",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/37873625",
+      "https://place.map.kakao.com/474531704"
+    ]
+  },
+  "/지점안내/경기/호평점/": {
+    "name": "호평점",
+    "note": "",
+    "road": "늘을3로 65-6",
+    "lot": "호평동 617-3",
+    "source": "https://www.wawacenter.com/center/394",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/1396918762",
+      "https://place.map.kakao.com/364985649"
+    ]
+  },
+  "/지점안내/세종/새롬점/": {
+    "name": "새롬점",
+    "note": "",
+    "road": "새롬중앙로 62-15",
+    "lot": "새롬동 579",
+    "source": "https://www.wawacenter.com/center/400",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/1448958062",
+      "https://place.map.kakao.com/1811931431"
+    ]
+  },
+  "/지점안내/서울/삼각산점/": {
+    "name": "삼각산점",
+    "note": "",
+    "road": "삼양로27길 43",
+    "lot": "미아동 811-9",
+    "source": "https://www.wawacenter.com/center/331",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/1073684803",
+      "https://place.map.kakao.com/377762882"
+    ]
+  },
+  "/지점안내/인천/청라점/": {
+    "name": "청라점",
+    "note": "",
+    "road": "중봉대로 588",
+    "lot": "청라동 162-14",
+    "source": "https://www.wawacenter.com/center/371",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/1595584108",
+      "https://place.map.kakao.com/1872117673"
+    ]
+  },
+  "/지점안내/울산/송정점/": {
+    "name": "송정점",
+    "note": "",
+    "road": "화산로 123",
+    "lot": "송정동 1232-1",
+    "source": "https://www.wawacenter.com/center/452",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/1733889242",
+      "https://place.map.kakao.com/1676311911",
+      "https://www.google.com/maps/place/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0+%EC%86%A1%EC%A0%95%EC%A0%90/data=!3m1!4b1!4m4!3m3!1s0x3567cbb1220e97d5:0x4998b91ee7d93b2d!16s%2Fg%2F11rq8vgbpw!20s8Q7FJ938%2B53C"
+    ]
+  },
+  "/지점안내/경기/갈매점/": {
+    "name": "갈매점",
+    "note": "",
+    "road": "갈매중앙로 79",
+    "lot": "갈매동 605-3",
+    "source": "https://www.wawacenter.com/center/421",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/1555966518",
+      "https://place.map.kakao.com/843853927"
+    ]
+  },
+  "/지점안내/경기/보라점/": {
+    "name": "보라점",
+    "note": "",
+    "road": "사은로126번길 6",
+    "lot": "보라동 140-7",
+    "source": "https://www.wawacenter.com/center/432",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/1106018967",
+      "https://place.map.kakao.com/1708225726"
+    ]
+  },
+  "/지점안내/서울/내발산점/": {
+    "name": "내발산점",
+    "note": "",
+    "road": "마곡중앙4로 74",
+    "lot": "마곡동 801-7",
+    "source": "https://www.wawacenter.com/center/323",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/1076596425",
+      "https://place.map.kakao.com/1746465741"
+    ]
+  },
+  "/지점안내/경기/비전점/": {
+    "name": "비전점",
+    "note": "",
+    "road": "평남로 937",
+    "lot": "비전동 1012-3",
+    "source": "https://www.wawacenter.com/center/232",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/37468347",
+      "https://place.map.kakao.com/27443094"
+    ]
+  },
+  "/지점안내/경북/사동점/": {
+    "name": "사동점",
+    "note": "",
+    "road": "백자로10길 1",
+    "lot": "사동 43",
+    "source": "https://www.wawacenter.com/center/506",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/1178672055",
+      "https://place.map.kakao.com/878366015"
+    ]
+  },
+  "/지점안내/대구/대구역점/": {
+    "name": "대구역점",
+    "note": "같은 건물의 2호관과 구분해 주세요. 대구역점은 302호, 2호관은 203호입니다.",
+    "road": "서성로 99",
+    "lot": "수창동 173",
+    "source": "https://www.wawacenter.com/center/479",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/1521588896",
+      "https://place.map.kakao.com/238094690"
+    ]
+  },
+  "/지점안내/경기/다산지금점/": {
+    "name": "다산지금점",
+    "note": "방문할 요일과 도착 예정 시각을 알려 주세요. 상담 가능한 시간과 실제 수업 시간은 다를 수 있습니다."
+  },
+  "/지점안내/대구/율하점/": {
+    "name": "율하점",
+    "note": "",
+    "road": "율하동로 32",
+    "lot": "율하동 1485",
+    "source": "https://www.wawacenter.com/center/426",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/1283077918",
+      "https://place.map.kakao.com/1721817948"
+    ]
+  },
+  "/지점안내/경기/망포점/": {
+    "name": "망포점",
+    "note": "",
+    "road": "영통로 127",
+    "lot": "망포동 543-2",
+    "source": "https://www.wawacenter.com/center/293",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/350496056",
+      "https://place.map.kakao.com/1013707399"
+    ]
+  },
+  "/지점안내/인천/웰카운티점/": {
+    "name": "웰카운티점",
+    "note": "",
+    "road": "인천타워대로54번길 15-5",
+    "lot": "송도동 9-16",
+    "source": "https://www.wawacenter.com/center/474",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/1966240438",
+      "https://place.map.kakao.com/547715026"
+    ]
+  },
+  "/지점안내/경기/비산점/": {
+    "name": "비산점",
+    "note": "",
+    "road": "관악대로 91",
+    "lot": "비산동 554-2",
+    "source": "https://www.wawacenter.com/center/316",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/468836044",
+      "https://place.map.kakao.com/1727070075"
+    ]
+  },
+  "/지점안내/대구/신월성점/": {
+    "name": "신월성점",
+    "note": "",
+    "road": "조암로 25",
+    "lot": "월성동 1848",
+    "source": "https://www.wawacenter.com/center/325",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/1240605398",
+      "https://place.map.kakao.com/121946832"
+    ]
+  },
+  "/지점안내/경기/기흥구청점/": {
+    "name": "기흥구청점",
+    "note": "방문할 요일과 도착 예정 시각을 알려 주세요. 상담 가능한 시간과 실제 수업 시간은 다를 수 있습니다.",
+    "road": "구갈로60번길 15",
+    "lot": "구갈동 354-6",
+    "source": "https://www.wawacenter.com/center/470",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/1794278743",
+      "https://place.map.kakao.com/473610388"
+    ]
+  },
+  "/지점안내/서울/은평점/": {
+    "name": "은평점",
+    "note": "진관2로 29-21의 드림스퀘어 안에서도 교실이 다를 수 있습니다. 방문할 층과 호수를 확인하세요.",
+    "road": "진관2로 29-21",
+    "lot": "진관동 72",
+    "source": "https://www.wawacenter.com/center/315",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/1050382337",
+      "https://place.map.kakao.com/52572008"
+    ]
+  },
+  "/지점안내/대구/대구장기점/": {
+    "name": "대구장기점",
+    "note": "",
+    "road": "장기로 252",
+    "lot": "장기동 535",
+    "source": "https://www.wawacenter.com/center/407",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/1783689755",
+      "https://place.map.kakao.com/1811901814"
+    ]
+  },
+  "/지점안내/서울/제기점/": {
+    "name": "제기점",
+    "note": "",
+    "road": "왕산로 61",
+    "lot": "용두동 231-10",
+    "source": "https://www.wawacenter.com/center/307",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/463574832",
+      "https://place.map.kakao.com/1284187101"
+    ]
+  },
+  "/지점안내/대구/반월당점/": {
+    "name": "반월당점",
+    "note": "",
+    "road": "대봉로 253",
+    "lot": "봉산동 185-33",
+    "source": "https://www.wawacenter.com/center/508",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/1953742229",
+      "https://place.map.kakao.com/977012270"
+    ]
+  },
+  "/지점안내/대구/수성만촌점/": {
+    "name": "수성만촌점",
+    "note": "",
+    "road": "화랑로8길 11-11",
+    "lot": "만촌동 1356-19",
+    "source": "https://www.wawacenter.com/center/405",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/1511896260",
+      "https://place.map.kakao.com/1800817910"
+    ]
+  },
+  "/지점안내/경기/철산점/": {
+    "name": "철산점",
+    "note": "",
+    "road": "도덕공원로 27",
+    "lot": "철산동 509-265",
+    "source": "https://www.wawacenter.com/center/270",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/37935509",
+      "https://place.map.kakao.com/1987372484"
+    ]
+  },
+  "/지점안내/경기/세교점/": {
+    "name": "세교점",
+    "note": "",
+    "road": "수청로 193",
+    "lot": "금암동 516-4",
+    "source": "https://www.wawacenter.com/center/440",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/1667881229",
+      "https://place.map.kakao.com/1708816247"
+    ]
+  },
+  "/지점안내/경기/시흥대야점/": {
+    "name": "시흥대야점",
+    "note": "",
+    "road": "은행로167번길 7",
+    "lot": "대야동 577-1",
+    "source": "https://www.wawacenter.com/center/420",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/1024551475",
+      "https://place.map.kakao.com/843900779"
+    ]
+  },
+  "/지점안내/경기/명지대역점/": {
+    "name": "명지대역점",
+    "note": "",
+    "road": "명지로40번길 4",
+    "lot": "역북동 750-2",
+    "source": "https://www.wawacenter.com/center/510",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/1124874046",
+      "https://place.map.kakao.com/1781238164",
+      "https://www.google.com/maps/place/%EB%AA%85%EC%A7%80%EB%8C%80%EC%97%AD%EC%A0%90%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%ED%95%99%EC%9B%90/data=!3m1!4b1!4m4!3m3!1s0x357b51b42a5298f5:0x179a28a46efed3d!16s%2Fg%2F11_227tdkf!20s8Q9965MQ%2B278"
+    ]
+  },
+  "/지점안내/경기/운정호수점/": {
+    "name": "운정호수점",
+    "note": "명품프라자3차에서 상담받을 호수를 먼저 확인한 뒤 방문해 주세요."
+  },
+  "/지점안내/경기/화정점/": {
+    "name": "화정점",
+    "note": "화신로에 있는 화정점과 화중로에 있는 더블유플러스 화정점은 방문 주소가 다릅니다.",
+    "road": "화신로 263",
+    "lot": "화정동 1000",
+    "source": "https://www.wawacenter.com/center/353",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/1743310564",
+      "https://place.map.kakao.com/1358071193"
+    ]
+  },
+  "/지점안내/경기/광명점/": {
+    "name": "광명점",
+    "note": "",
+    "road": "광명로 823",
+    "lot": "광명동 346-46",
+    "source": "https://www.wawacenter.com/center/391",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/1441964859",
+      "https://place.map.kakao.com/920824095"
+    ]
+  },
+  "/지점안내/충남/불당점/": {
+    "name": "불당점",
+    "note": "",
+    "road": "불당33길 22",
+    "lot": "불당동 1619",
+    "source": "https://www.wawacenter.com/center/423",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/1423332364",
+      "https://place.map.kakao.com/220681058"
+    ]
+  },
+  "/지점안내/강원/혁신점/": {
+    "name": "혁신점",
+    "note": "",
+    "road": "입춘로 110",
+    "lot": "반곡동 1886-5",
+    "source": "https://www.wawacenter.com/center/439",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/1928043730",
+      "https://place.map.kakao.com/1711024234"
+    ]
+  },
+  "/지점안내/충북/산남점/": {
+    "name": "산남점",
+    "note": "",
+    "road": "산남로 18",
+    "lot": "산남동 494",
+    "source": "https://www.wawacenter.com/center/269",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/37993056",
+      "https://place.map.kakao.com/702677960"
+    ]
+  },
+  "/지점안내/경기/인창점/": {
+    "name": "인창점",
+    "note": "",
+    "road": "건원대로 36",
+    "lot": "인창동 670-7",
+    "source": "https://www.wawacenter.com/center/228",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/37471312",
+      "https://place.map.kakao.com/27443085"
+    ]
+  },
+  "/지점안내/서울/하계점/": {
+    "name": "하계점",
+    "note": "노원로 257의 401호를 확인하세요. 지도가 다른 건물을 가리킨다면 도로명과 건물번호를 함께 검색해 보세요.",
+    "road": "노원로 257",
+    "lot": "하계동 251-4",
+    "source": "https://www.wawacenter.com/center/239",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/37486427",
+      "https://place.map.kakao.com/27443163"
+    ]
+  },
+  "/지점안내/경기/운정점/": {
+    "name": "운정점",
+    "note": "",
+    "road": "미래로 369-58",
+    "lot": "동패동 1758-1",
+    "source": "https://www.wawacenter.com/center/328",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/1474377812",
+      "https://place.map.kakao.com/1093083997"
+    ]
+  },
+  "/지점안내/충남/쌍용점/": {
+    "name": "쌍용점",
+    "note": "",
+    "road": "불당대로 260",
+    "lot": "쌍용동 222",
+    "source": "https://www.wawacenter.com/center/277",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/38431650",
+      "https://place.map.kakao.com/1610754226"
+    ]
+  },
+  "/지점안내/강원/강릉교동점/": {
+    "name": "강릉교동점",
+    "note": "",
+    "road": "정원로 44",
+    "lot": "교동 1889-6",
+    "source": "https://www.wawacenter.com/center/313",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/541221073",
+      "https://place.map.kakao.com/979612092"
+    ]
+  },
+  "/지점안내/충북/개신점/": {
+    "name": "개신점",
+    "note": "",
+    "road": "경신로 31-1",
+    "lot": "개신동 624",
+    "source": "https://www.wawacenter.com/center/226",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/37495108",
+      "https://place.map.kakao.com/27443070",
+      "https://www.google.com/maps/place/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0+%EA%B0%9C%EC%8B%A0%EC%A0%90/data=!3m1!4b1!4m4!3m3!1s0x3565294e67c9919b:0x3bbaf761a87e0f1e!16s%2Fg%2F11tjlqq737!20s8Q89JCCW%2B753"
+    ]
+  },
+  "/지점안내/인천/인천삼산점/": {
+    "name": "인천삼산점",
+    "note": "",
+    "road": "체육관로 32",
+    "lot": "삼산동 459-2",
+    "source": "https://www.wawacenter.com/center/398",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/1945013294",
+      "https://place.map.kakao.com/1811745401"
+    ]
+  },
+  "/지점안내/전북/송천점/": {
+    "name": "송천점",
+    "note": "",
+    "road": "솔내로 129",
+    "lot": "송천동1가 116",
+    "source": "https://www.wawacenter.com/center/305",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/698927210",
+      "https://place.map.kakao.com/1266588417"
+    ]
+  },
+  "/지점안내/대구/이곡점/": {
+    "name": "이곡점",
+    "note": "방문할 요일과 도착 예정 시각을 알려 주세요. 상담 가능한 시간과 실제 수업 시간은 다를 수 있습니다.",
+    "road": "달구벌대로259길 33",
+    "lot": "이곡동 1246-3",
+    "source": "https://www.wawacenter.com/center/240",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/37520412",
+      "https://place.map.kakao.com/27443178"
+    ]
+  },
+  "/지점안내/경기/수지점/": {
+    "name": "수지점",
+    "note": "",
+    "road": "문정로 13",
+    "lot": "풍덕천동 1080-20",
+    "source": "https://www.wawacenter.com/center/393",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/1030034442",
+      "https://place.map.kakao.com/1865929700"
+    ]
+  },
+  "/지점안내/경기/별가람점/": {
+    "name": "별가람점",
+    "note": "",
+    "road": "덕송1로55번길 20",
+    "lot": "별내동 824-2",
+    "source": "https://www.wawacenter.com/center/489",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/1073411869",
+      "https://place.map.kakao.com/41104830"
+    ]
+  },
+  "/지점안내/대구/이시아폴리스점/": {
+    "name": "이시아폴리스점",
+    "note": "토요일 상담을 원하시면 출발 전에 상담 가능한 시각과 수업 시작 시각을 따로 확인해 주세요.",
+    "road": "팔공로51길 33",
+    "lot": "봉무동 1543-1",
+    "source": "https://www.wawacenter.com/center/517",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/2099038671",
+      "https://place.map.kakao.com/34782557"
+    ]
+  },
+  "/지점안내/광주/신창점/": {
+    "name": "신창점",
+    "note": "",
+    "road": "신창로 129",
+    "lot": "신창동 1129-1",
+    "source": "https://www.wawacenter.com/center/370",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/1703878606",
+      "https://place.map.kakao.com/224758252"
+    ]
+  },
+  "/지점안내/경기/병점점/": {
+    "name": "병점점",
+    "note": "",
+    "road": "병점1로 221",
+    "lot": "진안동 876-4",
+    "source": "https://www.wawacenter.com/center/424",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/1408342023",
+      "https://place.map.kakao.com/221956240"
+    ]
+  },
+  "/지점안내/부산/반여점/": {
+    "name": "반여점",
+    "note": "",
+    "road": "반여로 102",
+    "lot": "반여동 1629-2",
+    "source": "https://www.wawacenter.com/center/429",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/1537547448",
+      "https://place.map.kakao.com/2037679436"
+    ]
+  },
+  "/지점안내/경남/상남점/": {
+    "name": "상남점",
+    "note": "",
+    "road": "마디미동로 25",
+    "lot": "상남동 19-2",
+    "source": "https://www.wawacenter.com/center/271",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/37935498",
+      "https://place.map.kakao.com/1257573021"
+    ]
+  },
+  "/지점안내/울산/복산점/": {
+    "name": "복산점",
+    "note": "",
+    "road": "번영로 461",
+    "lot": "복산동 65-4",
+    "source": "https://www.wawacenter.com/center/379",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/1698385878",
+      "https://place.map.kakao.com/1226944655"
+    ]
+  },
+  "/지점안내/경기/풍동점/": {
+    "name": "풍동점",
+    "note": "",
+    "road": "숲속마을로 44",
+    "lot": "풍동 1280-1",
+    "source": "https://www.wawacenter.com/center/359",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/1131862441",
+      "https://place.map.kakao.com/1787352326"
+    ]
+  },
+  "/지점안내/대전/반석점/": {
+    "name": "반석점",
+    "note": "",
+    "road": "지족로 282",
+    "lot": "지족동 1023-5",
+    "source": "https://www.wawacenter.com/center/376",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/1703200807",
+      "https://place.map.kakao.com/924345312"
+    ]
+  },
+  "/지점안내/경기/삼송점/": {
+    "name": "삼송점",
+    "note": "",
+    "road": "신원로 36",
+    "lot": "신원동 621-1",
+    "source": "https://www.wawacenter.com/center/446",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/1591712563",
+      "https://place.map.kakao.com/1708305483"
+    ]
+  },
+  "/지점안내/서울/염창점/": {
+    "name": "염창점",
+    "note": "",
+    "road": "양천로67길 15",
+    "lot": "염창동 242-11",
+    "source": "https://www.wawacenter.com/center/360",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/1460488626",
+      "https://place.map.kakao.com/454591546"
+    ]
+  },
+  "/지점안내/경기/옥정점/": {
+    "name": "옥정점",
+    "note": "",
+    "road": "옥정로 218",
+    "lot": "옥정동 963-6",
+    "source": "https://www.wawacenter.com/center/477",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/1843826416",
+      "https://place.map.kakao.com/1355020889"
+    ]
+  },
+  "/지점안내/대구/침산점/": {
+    "name": "침산점",
+    "note": "",
+    "road": "침산남로 140",
+    "lot": "침산동 260-8",
+    "source": "https://www.wawacenter.com/center/366",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/1067656784",
+      "https://place.map.kakao.com/453365204"
+    ]
+  },
+  "/지점안내/경기/부발점/": {
+    "name": "부발점",
+    "note": "수업을 듣는 교실과 상담 장소가 같은지, 어느 호실을 방문하면 되는지 확인해 주세요."
+  },
+  "/지점안내/경기/상현점/": {
+    "name": "상현점",
+    "note": "만현로 120 건물에 도착하기 전에 상담받을 동과 호수를 확인해 주세요."
+  },
+  "/지점안내/충남/신방점/": {
+    "name": "신방점",
+    "note": "",
+    "road": "서부대로 276",
+    "lot": "신방동 886",
+    "source": "https://www.wawacenter.com/center/231",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/37520438",
+      "https://place.map.kakao.com/27443086"
+    ]
+  },
+  "/지점안내/서울/상암점/": {
+    "name": "상암점",
+    "note": "지번 대신 상암산로1길 73을 검색하면 월드프라자 건물을 찾을 수 있습니다."
+  },
+  "/지점안내/강원/단구점/": {
+    "name": "단구점",
+    "note": "단구동에서 처음 방문하신다면 출발 전 상담할 때 건물의 도로명 번호와 교실 호수를 함께 확인해 주세요."
+  },
+  "/지점안내/경기/신곡점/": {
+    "name": "신곡점",
+    "note": "의정부 금오종합상가에서 상담할 때는 건물 동과 호수를 함께 확인하세요."
+  },
+  "/지점안내/대구/진천점/": {
+    "name": "진천점",
+    "note": "수업을 듣는 교실과 상담 장소가 같은지, 어느 호실을 방문하면 되는지 확인해 주세요."
+  },
+  "/지점안내/경남/석동점/": {
+    "name": "석동점",
+    "note": "",
+    "road": "석동로 51",
+    "lot": "석동 654-3",
+    "source": "https://www.wawacenter.com/center/453",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/1880943831",
+      "https://place.map.kakao.com/1677021527"
+    ]
+  },
+  "/지점안내/서울/금천점/": {
+    "name": "금천점",
+    "note": "",
+    "road": "금하로 763",
+    "lot": "시흥동 1013-7",
+    "source": "https://www.wawacenter.com/center/365",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/1056246431",
+      "https://place.map.kakao.com/818125347"
+    ]
+  },
+  "/지점안내/인천/동춘점/": {
+    "name": "동춘점",
+    "note": "",
+    "road": "앵고개로264번길 40",
+    "lot": "동춘동 933-6",
+    "source": "https://www.wawacenter.com/center/458",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/1107996972",
+      "https://place.map.kakao.com/923758547"
+    ]
+  },
+  "/지점안내/경기/장곡점/": {
+    "name": "장곡점",
+    "note": "",
+    "road": "진말로 7",
+    "lot": "장곡동 819-2",
+    "source": "https://www.wawacenter.com/center/304",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/1194348413",
+      "https://place.map.kakao.com/2089501440"
+    ]
+  },
+  "/지점안내/경기/산내점/": {
+    "name": "산내점",
+    "note": "",
+    "road": "청암로17번길 21",
+    "lot": "목동동 935-2",
+    "source": "https://www.wawacenter.com/center/422",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/1126331949",
+      "https://place.map.kakao.com/484205762"
+    ]
+  },
+  "/지점안내/경기/중산점/": {
+    "name": "중산점",
+    "note": "",
+    "road": "중산로 103",
+    "lot": "중산동 1691",
+    "source": "https://www.wawacenter.com/center/512",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/1374985413",
+      "https://place.map.kakao.com/825065884"
+    ]
+  },
+  "/지점안내/경북/정평점/": {
+    "name": "정평점",
+    "note": "수업을 듣는 교실과 상담 장소가 같은지, 어느 호실을 방문하면 되는지 확인해 주세요."
+  },
+  "/지점안내/제주/노형점/": {
+    "name": "노형점",
+    "note": "",
+    "road": "과원북4길 27",
+    "lot": "노형동 728",
+    "source": "https://www.wawacenter.com/center/285",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/38526380",
+      "https://place.map.kakao.com/1715528475"
+    ]
+  },
+  "/지점안내/경북/두호점/": {
+    "name": "두호점",
+    "note": "",
+    "road": "용두산길 32",
+    "lot": "두호동 1081-2",
+    "source": "https://www.wawacenter.com/center/224",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/37452369",
+      "https://place.map.kakao.com/27443038"
+    ]
+  },
+  "/지점안내/경기/단대점/": {
+    "name": "단대점",
+    "note": "",
+    "road": "산성대로 423",
+    "lot": "단대동 111-3",
+    "source": "https://www.wawacenter.com/center/388",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/1072222970",
+      "https://place.map.kakao.com/1074189118"
+    ]
+  },
+  "/지점안내/경기/동백점/": {
+    "name": "동백점",
+    "note": "수업을 듣는 교실과 상담 장소가 같은지, 어느 호실을 방문하면 되는지 확인해 주세요."
+  },
+  "/지점안내/서울/신도림점/": {
+    "name": "신도림점",
+    "note": "",
+    "road": "신도림로 20",
+    "lot": "신도림동 397-2",
+    "source": "https://www.wawacenter.com/center/311",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/1009326536",
+      "https://place.map.kakao.com/1136801687"
+    ]
+  },
+  "/지점안내/충북/충주용산점/": {
+    "name": "충주용산점",
+    "note": "수업을 듣는 교실과 상담 장소가 같은지, 어느 호실을 방문하면 되는지 확인해 주세요."
+  },
+  "/지점안내/경기/운양점/": {
+    "name": "운양점",
+    "note": "",
+    "road": "김포한강11로 288-37",
+    "lot": "운양동 1296-7",
+    "source": "https://www.wawacenter.com/center/417",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/1593153818",
+      "https://place.map.kakao.com/1022662189"
+    ]
+  },
+  "/지점안내/대전/둔산점/": {
+    "name": "둔산점",
+    "note": "",
+    "road": "둔산로 142",
+    "lot": "둔산동 1487",
+    "source": "https://www.wawacenter.com/center/222",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/37492155",
+      "https://place.map.kakao.com/27443035"
+    ]
+  },
+  "/지점안내/경기/반달점/": {
+    "name": "반달점",
+    "note": "",
+    "road": "상일로 69",
+    "lot": "상동 397",
+    "source": "https://www.wawacenter.com/center/494",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/1487953952",
+      "https://place.map.kakao.com/76580935"
+    ]
+  },
+  "/지점안내/서울/광장점/": {
+    "name": "광장점",
+    "note": "",
+    "road": "광나루로 584",
+    "lot": "구의동 202-4",
+    "source": "https://www.wawacenter.com/center/344",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/1988547567",
+      "https://place.map.kakao.com/1874218940"
+    ]
+  },
+  "/지점안내/충북/칠금점/": {
+    "name": "칠금점",
+    "note": "",
+    "road": "계명대로 29",
+    "lot": "칠금동 842",
+    "source": "https://www.wawacenter.com/center/327",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/1261035531",
+      "https://place.map.kakao.com/1208944954"
+    ]
+  },
+  "/지점안내/경기/봉담점/": {
+    "name": "봉담점",
+    "note": "",
+    "road": "상리중심상가길 28-8",
+    "lot": "상리 688-2",
+    "source": "https://www.wawacenter.com/center/511",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/1368273101",
+      "https://place.map.kakao.com/1283572088"
+    ]
+  },
+  "/지점안내/경기/오산점/": {
+    "name": "오산점",
+    "note": "",
+    "road": "성호대로 121",
+    "lot": "오산동 925-5",
+    "source": "https://www.wawacenter.com/center/264",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/37746345",
+      "https://place.map.kakao.com/996143644"
+    ]
+  },
+  "/지점안내/경기/소하점/": {
+    "name": "소하점",
+    "note": "",
+    "road": "오리로 346",
+    "lot": "소하동 1380",
+    "source": "https://www.wawacenter.com/center/392",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/1406548403",
+      "https://place.map.kakao.com/175431435"
+    ]
+  },
+  "/지점안내/인천/루원시티점/": {
+    "name": "루원시티점",
+    "note": "",
+    "road": "새오개로111번안길 23",
+    "lot": "신현동 307-5",
+    "source": "https://www.wawacenter.com/center/456",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/1803190936",
+      "https://place.map.kakao.com/148937868"
+    ]
+  },
+  "/지점안내/경기/탄현점/": {
+    "name": "탄현점",
+    "note": "",
+    "road": "산현로17번길 23",
+    "lot": "탄현동 1576-2",
+    "source": "https://www.wawacenter.com/center/395",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/1581712822",
+      "https://place.map.kakao.com/1812256916"
+    ]
+  },
+  "/지점안내/대구/대구도남점/": {
+    "name": "대구도남점",
+    "note": "위너프라자를 찾을 때는 도로명 주소인 도남중앙로7길 20-3으로 확인해 주세요."
+  },
+  "/지점안내/경기/신봉점/": {
+    "name": "신봉점",
+    "note": "토요일 상담을 원하시면 출발 전에 상담 가능한 시각과 수업 시작 시각을 따로 확인해 주세요.",
+    "road": "신봉2로 60",
+    "lot": "신봉동 925",
+    "source": "https://www.wawacenter.com/center/519",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/2089130343",
+      "https://place.map.kakao.com/779154359"
+    ]
+  },
+  "/지점안내/광주/치평점/": {
+    "name": "치평점",
+    "note": "",
+    "road": "치평로 76",
+    "lot": "치평동 1184-3",
+    "source": "https://www.wawacenter.com/center/236",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/37450120",
+      "https://place.map.kakao.com/27443131"
+    ]
+  },
+  "/지점안내/경기/미사점/": {
+    "name": "미사점",
+    "note": "",
+    "road": "미사강변대로 212",
+    "lot": "망월동 968-1",
+    "source": "https://www.wawacenter.com/center/387",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/1478532150",
+      "https://place.map.kakao.com/881427346"
+    ]
+  },
+  "/지점안내/경기/이충점/": {
+    "name": "이충점",
+    "note": "",
+    "road": "이충로 49-31",
+    "lot": "이충동 664-4",
+    "source": "https://www.wawacenter.com/center/445",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/1744376484",
+      "https://place.map.kakao.com/1708413138"
+    ]
+  },
+  "/지점안내/경기/마두점/": {
+    "name": "마두점",
+    "note": "",
+    "road": "중앙로 1191",
+    "lot": "장항동 890-5",
+    "source": "https://www.wawacenter.com/center/436",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/1343187894",
+      "https://place.map.kakao.com/1709923746"
+    ]
+  },
+  "/지점안내/경기/하남풍산점/": {
+    "name": "하남풍산점",
+    "note": "토요일 상담을 원하시면 출발 전에 상담 가능한 시각과 수업 시작 시각을 따로 확인해 주세요.",
+    "road": "덕풍동로 119",
+    "lot": "덕풍동 742-2",
+    "source": "https://www.wawacenter.com/center/485",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/1357107948",
+      "https://place.map.kakao.com/321374271"
+    ]
+  },
+  "/지점안내/광주/진월점/": {
+    "name": "진월점",
+    "note": "",
+    "road": "광복마을길 47",
+    "lot": "진월동 285-7",
+    "source": "https://www.wawacenter.com/center/449",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/1988568610",
+      "https://place.map.kakao.com/400907137"
+    ]
+  },
+  "/지점안내/경기/영통점/": {
+    "name": "영통점",
+    "note": "방문할 요일과 도착 예정 시각을 알려 주세요. 상담 가능한 시간과 실제 수업 시간은 다를 수 있습니다.",
+    "road": "봉영로 1623",
+    "lot": "영통동 958-1",
+    "source": "https://www.wawacenter.com/center/235",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/37486258",
+      "https://place.map.kakao.com/27443153"
+    ]
+  },
+  "/지점안내/경기/반송점/": {
+    "name": "반송점",
+    "note": "",
+    "road": "동탄원천로 163",
+    "lot": "반송동 86-4",
+    "source": "https://www.wawacenter.com/center/322",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/1061065417",
+      "https://place.map.kakao.com/1640571388"
+    ]
+  },
+  "/지점안내/경기/산본점/": {
+    "name": "산본점",
+    "note": "토요일 상담을 원하시면 출발 전에 상담 가능한 시각과 수업 시작 시각을 따로 확인해 주세요.",
+    "road": "산본로 394",
+    "lot": "산본동 1099-2",
+    "source": "https://www.wawacenter.com/center/500",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/1607546202",
+      "https://place.map.kakao.com/1554956502"
+    ]
+  },
+  "/지점안내/경기/갈산점/": {
+    "name": "갈산점",
+    "note": "이천 갈산점으로 방문할 때는 영창로 314 주공프라자 504호를 확인하세요."
+  },
+  "/지점안내/대전/관평점/": {
+    "name": "관평점",
+    "note": "",
+    "road": "관평2로 46",
+    "lot": "관평동 907",
+    "source": "https://www.wawacenter.com/center/408",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/1761508289",
+      "https://place.map.kakao.com/1480335374"
+    ]
+  },
+  "/지점안내/대전/송촌점/": {
+    "name": "송촌점",
+    "note": "",
+    "road": "동춘당로94번길 11-7",
+    "lot": "송촌동 460-5",
+    "source": "https://www.wawacenter.com/center/357",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/1946158514",
+      "https://place.map.kakao.com/517779643"
+    ]
+  },
+  "/지점안내/경남/거제수월점/": {
+    "name": "거제수월점",
+    "note": "방문할 요일과 도착 예정 시각을 알려 주세요. 상담 가능한 시간과 실제 수업 시간은 다를 수 있습니다.",
+    "road": "수양로 462",
+    "lot": "수월동 1043-153",
+    "source": "https://www.wawacenter.com/center/442",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/1314335473",
+      "https://place.map.kakao.com/1708799624"
+    ]
+  },
+  "/지점안내/경기/오산대역점/": {
+    "name": "오산대역점",
+    "note": "방문할 요일과 도착 예정 시각을 알려 주세요. 상담 가능한 시간과 실제 수업 시간은 다를 수 있습니다.",
+    "road": "내삼미로 85",
+    "lot": "수청동 620-4",
+    "source": "https://www.wawacenter.com/center/403",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/1388641235",
+      "https://place.map.kakao.com/1789980649"
+    ]
+  },
+  "/지점안내/충북/복대점/": {
+    "name": "복대점",
+    "note": "",
+    "road": "진재로 37",
+    "lot": "복대동 2648",
+    "source": "https://www.wawacenter.com/center/410",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/1608154666",
+      "https://place.map.kakao.com/1024118397"
+    ]
+  },
+  "/지점안내/경기/행신점/": {
+    "name": "행신점",
+    "note": "",
+    "road": "중앙로 442",
+    "lot": "행신동 1083",
+    "source": "https://www.wawacenter.com/center/478",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/1775756336",
+      "https://place.map.kakao.com/1504017356"
+    ]
+  },
+  "/지점안내/경기/향남점/": {
+    "name": "향남점",
+    "note": "",
+    "road": "발안로 103-6",
+    "lot": "행정리 474-5",
+    "source": "https://www.wawacenter.com/center/343",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/1849318816",
+      "https://place.map.kakao.com/1047435714"
+    ]
+  },
+  "/지점안내/경기/덕이점/": {
+    "name": "덕이점",
+    "note": "방문할 요일과 도착 예정 시각을 알려 주세요. 상담 가능한 시간과 실제 수업 시간은 다를 수 있습니다.",
+    "road": "하이파크2로 40",
+    "lot": "덕이동 1543",
+    "source": "https://www.wawacenter.com/center/444",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/1247281412",
+      "https://place.map.kakao.com/1708762761"
+    ]
+  },
+  "/지점안내/경기/이매점/": {
+    "name": "이매점",
+    "note": "",
+    "road": "이매로 49",
+    "lot": "이매동 115-4",
+    "source": "https://www.wawacenter.com/center/273",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/37854941",
+      "https://place.map.kakao.com/1981716459"
+    ]
+  },
+  "/지점안내/서울/구산점/": {
+    "name": "구산점",
+    "note": "",
+    "road": "연서로 130",
+    "lot": "역촌동 1-40",
+    "source": "https://www.wawacenter.com/center/321",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/1983898080",
+      "https://place.map.kakao.com/1091020828"
+    ]
+  },
+  "/지점안내/경기/고잔점/": {
+    "name": "고잔점",
+    "note": "네이버 지도에서는 ‘와와학습코칭센터 안산점’으로 표시됩니다. 폴리타운 B동 513호를 확인하세요.",
+    "road": "광덕대로 130",
+    "lot": "고잔동 775",
+    "source": "https://www.wawacenter.com/center/1",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/1926318121",
+      "https://place.map.kakao.com/27442766"
+    ],
+    "alias": "와와학습코칭센터 안산점"
+  },
+  "/지점안내/경기/사우점/": {
+    "name": "사우점",
+    "note": "",
+    "road": "사우중로 77",
+    "lot": "북변동 824",
+    "source": "https://www.wawacenter.com/center/386",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/1983299542",
+      "https://place.map.kakao.com/288620977"
+    ]
+  },
+  "/지점안내/경기/배곧점/": {
+    "name": "배곧점",
+    "note": "",
+    "road": "배곧4로 22",
+    "lot": "배곧동 122",
+    "source": "https://www.wawacenter.com/center/509",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/1348896912",
+      "https://place.map.kakao.com/438971066"
+    ]
+  },
+  "/지점안내/대구/복현점/": {
+    "name": "복현점",
+    "note": "수업을 듣는 교실과 상담 장소가 같은지, 어느 호실을 방문하면 되는지 확인해 주세요."
+  },
+  "/지점안내/경기/원당점/": {
+    "name": "원당점",
+    "note": "",
+    "road": "고양대로1384번길 7-5",
+    "lot": "성사동 720-2",
+    "source": "https://www.wawacenter.com/center/402",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/1512563037",
+      "https://place.map.kakao.com/1789945756"
+    ]
+  },
+  "/지점안내/대전/지족점/": {
+    "name": "지족점",
+    "note": "",
+    "road": "은구비남로33번길 54",
+    "lot": "지족동 910-7",
+    "source": "https://www.wawacenter.com/center/44",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/726401882",
+      "https://place.map.kakao.com/1811584463"
+    ]
+  },
+  "/지점안내/경기/범박점/": {
+    "name": "범박점",
+    "note": "",
+    "road": "은성로 132",
+    "lot": "소사본동 409-4",
+    "source": "https://www.wawacenter.com/center/431",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/1201578343",
+      "https://place.map.kakao.com/1709653110"
+    ]
+  },
+  "/지점안내/부산/동래점/": {
+    "name": "동래점",
+    "note": "",
+    "road": "충렬대로 129-1",
+    "lot": "온천동 1434-8",
+    "source": "https://www.wawacenter.com/center/326",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/1595281317",
+      "https://place.map.kakao.com/109638806"
+    ]
+  },
+  "/지점안내/서울/목동점/": {
+    "name": "목동점",
+    "note": "",
+    "road": "목동동로8길 23",
+    "lot": "신정동 282-2",
+    "source": "https://www.wawacenter.com/center/300",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/871537529",
+      "https://place.map.kakao.com/719970080"
+    ]
+  },
+  "/지점안내/대구/알파시티점/": {
+    "name": "알파시티점",
+    "note": "",
+    "road": "알파시티2로 19",
+    "lot": "시지동 579-3",
+    "source": "https://www.wawacenter.com/center/475",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/1353320999",
+      "https://place.map.kakao.com/1328212300"
+    ]
+  },
+  "/지점안내/경기/다산점/": {
+    "name": "다산점",
+    "note": "",
+    "road": "다산중앙로146번길 12-14",
+    "lot": "다산동 6054-2",
+    "source": "https://www.wawacenter.com/center/385",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/1038264914",
+      "https://place.map.kakao.com/1987117418"
+    ]
+  },
+  "/지점안내/경기/용인백현점/": {
+    "name": "용인백현점",
+    "note": "",
+    "road": "동백7로 83",
+    "lot": "동백동 598-5",
+    "source": "https://www.wawacenter.com/center/520",
+    "places": [
+      "https://map.naver.com/p/search/%EB%AA%A8%EB%91%90%EC%98%A4%EB%A6%84%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%ED%95%99%EC%9B%90/place/2095559133",
+      "https://place.map.kakao.com/34253463"
+    ]
+  },
+  "/지점안내/인천/논현점/": {
+    "name": "논현점",
+    "note": "",
+    "road": "청능대로 559",
+    "lot": "논현동 631-6",
+    "source": "https://www.wawacenter.com/center/362",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/1565533335",
+      "https://place.map.kakao.com/1985072686"
+    ]
+  },
+  "/지점안내/경기/천천점/": {
+    "name": "천천점",
+    "note": "",
+    "road": "덕영대로535번길 34",
+    "lot": "천천동 524-2",
+    "source": "https://www.wawacenter.com/center/234",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/37486296",
+      "https://place.map.kakao.com/27443150"
+    ]
+  },
+  "/지점안내/경북/옥계점/": {
+    "name": "옥계점",
+    "note": "",
+    "road": "산호대로31길 16",
+    "lot": "옥계동 731-2",
+    "source": "https://www.wawacenter.com/center/378",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/1213324975",
+      "https://place.map.kakao.com/669359383",
+      "https://www.google.com/maps/place/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%ED%95%99%EC%9B%90+%EC%98%A5%EA%B3%84%EC%A0%90/data=!3m1!4b1!4m4!3m3!1s0x3565c5b5c663a88f:0x90688886a2ba861d!16s%2Fg%2F11j2wj480j!20s8Q8C4CQF%2B322"
+    ]
+  },
+  "/지점안내/경기/옥길스타점/": {
+    "name": "옥길스타점",
+    "note": "토요일 상담을 원하시면 출발 전에 상담 가능한 시각과 수업 시작 시각을 따로 확인해 주세요.",
+    "road": "범안로 231-15",
+    "lot": "옥길동 777-2",
+    "source": "https://www.wawacenter.com/center/505",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/1204520046",
+      "https://place.map.kakao.com/1629127377"
+    ]
+  },
+  "/지점안내/경기/다산도농점/": {
+    "name": "다산도농점",
+    "note": "",
+    "road": "도농로 29",
+    "lot": "다산동 4065",
+    "source": "https://www.wawacenter.com/center/484",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/1303059267",
+      "https://place.map.kakao.com/247083743"
+    ]
+  },
+  "/지점안내/경기/화성태안점/": {
+    "name": "화성태안점",
+    "note": "병점점과 구분하려면 병점중앙로 87을 검색하고 상담 장소가 408호인지 확인하세요."
+  },
+  "/지점안내/인천/부평점/": {
+    "name": "부평점",
+    "note": "",
+    "road": "부흥로 264",
+    "lot": "부평동 529-40",
+    "source": "https://www.wawacenter.com/center/4",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/1974113421",
+      "https://place.map.kakao.com/27432682"
+    ]
+  },
+  "/지점안내/충북/가경점/": {
+    "name": "가경점",
+    "note": "",
+    "road": "서현북로 18",
+    "lot": "가경동 1841",
+    "source": "https://www.wawacenter.com/center/513",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/2098082383",
+      "https://place.map.kakao.com/2146390848"
+    ]
+  },
+  "/지점안내/경기/별내중앙점/": {
+    "name": "별내중앙점",
+    "note": "",
+    "road": "별내3로 66",
+    "lot": "별내동 1026",
+    "source": "https://www.wawacenter.com/center/525",
+    "places": [
+      "https://map.naver.com/p/search/%EB%AA%A8%EB%91%90%EC%98%A4%EB%A6%84%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%ED%95%99%EC%9B%90/place/2054075712",
+      "https://place.map.kakao.com/1720144788"
+    ]
+  },
+  "/지점안내/경기/영통구청점/": {
+    "name": "영통구청점",
+    "note": "",
+    "road": "매탄로108번길 10",
+    "lot": "매탄동 1262-1",
+    "source": "https://www.wawacenter.com/center/350",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/1997703847",
+      "https://place.map.kakao.com/1121540736"
+    ]
+  },
+  "/지점안내/경기/진접점/": {
+    "name": "진접점",
+    "note": "",
+    "road": "해밀예당1로 171",
+    "lot": "금곡리 974-2",
+    "source": "https://www.wawacenter.com/center/461",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/1943757644",
+      "https://place.map.kakao.com/969718171"
+    ]
+  },
+  "/지점안내/부산/화명점/": {
+    "name": "화명점",
+    "note": "",
+    "road": "금곡대로285번길 19",
+    "lot": "화명동 2287-1",
+    "source": "https://www.wawacenter.com/center/430",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/1781714660",
+      "https://place.map.kakao.com/2049580636"
+    ]
+  },
+  "/지점안내/대전/태평점/": {
+    "name": "태평점",
+    "note": "",
+    "road": "태평로 15",
+    "lot": "태평동 422-7",
+    "source": "https://www.wawacenter.com/center/358",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/1631983672",
+      "https://place.map.kakao.com/1143777324"
+    ]
+  },
+  "/지점안내/강원/후평점/": {
+    "name": "후평점",
+    "note": "방문할 요일과 도착 예정 시각을 알려 주세요. 상담 가능한 시간과 실제 수업 시간은 다를 수 있습니다.",
+    "road": "춘천로 316",
+    "lot": "후평동 905",
+    "source": "https://www.wawacenter.com/center/368",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/1102034314",
+      "https://place.map.kakao.com/1400239156"
+    ]
+  },
+  "/지점안내/서울/가좌점/": {
+    "name": "가좌점",
+    "note": "",
+    "road": "가재울로 52",
+    "lot": "남가좌동 206-11",
+    "source": "https://www.wawacenter.com/center/383",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/1541594931",
+      "https://place.map.kakao.com/529345446"
+    ]
+  },
+  "/지점안내/경기/동탄호수점/": {
+    "name": "동탄호수점",
+    "note": "",
+    "road": "동탄순환대로 127-19",
+    "lot": "산척동 728-3",
+    "source": "https://www.wawacenter.com/center/389",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/1207221826",
+      "https://place.map.kakao.com/1484371090"
+    ]
+  },
+  "/지점안내/대전/관저점/": {
+    "name": "관저점",
+    "note": "출발 전에 도로명과 건물번호를 함께 확인해 주세요.",
+    "road": "구봉로 133",
+    "lot": "",
+    "source": "https://www.wawacenter.com/center/309",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/425479762",
+      "https://place.map.kakao.com/1113340670"
+    ]
+  },
+  "/지점안내/경기/상동점/": {
+    "name": "상동점",
+    "note": "",
+    "road": "송내대로265번길 67",
+    "lot": "상동 536-2",
+    "source": "https://www.wawacenter.com/center/279",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/38453973",
+      "https://place.map.kakao.com/1604320739"
+    ]
+  },
+  "/지점안내/경기/탄벌점/": {
+    "name": "탄벌점",
+    "note": "",
+    "road": "벌원길 61",
+    "lot": "탄벌동 41-17",
+    "source": "https://www.wawacenter.com/center/438",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/1954586858",
+      "https://place.map.kakao.com/227583963"
+    ]
+  },
+  "/지점안내/경기/센트럴점/": {
+    "name": "센트럴점",
+    "note": "",
+    "road": "미사강변대로 84",
+    "lot": "풍산동 504",
+    "source": "https://www.wawacenter.com/center/384",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/1144887285",
+      "https://place.map.kakao.com/1944919023"
+    ]
+  },
+  "/지점안내/서울/당산점/": {
+    "name": "당산점",
+    "note": "",
+    "road": "당산로44길 3",
+    "lot": "당산동5가 11-34",
+    "source": "https://www.wawacenter.com/center/375",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/1323029803",
+      "https://place.map.kakao.com/2145999310"
+    ]
+  },
+  "/지점안내/대구/칠곡점/": {
+    "name": "칠곡점",
+    "note": "",
+    "road": "구암로 149",
+    "lot": "동천동 877-1",
+    "source": "https://www.wawacenter.com/center/406",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/1447216676",
+      "https://place.map.kakao.com/1801182151"
+    ]
+  },
+  "/지점안내/강원/석사점/": {
+    "name": "석사점",
+    "note": "석사점과 석사2호점 명칭을 구분하기 어렵다면 지석로 85의 703호가 방문할 곳인지 확인해 주세요."
+  },
+  "/지점안내/경기/금릉점/": {
+    "name": "금릉점",
+    "note": "",
+    "road": "금빛로 24-27",
+    "lot": "금촌동 988-6",
+    "source": "https://www.wawacenter.com/center/369",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/1266196698",
+      "https://place.map.kakao.com/922354085"
+    ]
+  },
+  "/지점안내/전북/전주혁신점/": {
+    "name": "전주혁신점",
+    "note": "",
+    "road": "출판로 42",
+    "lot": "갈산리 661-7",
+    "source": "https://www.wawacenter.com/center/503",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/1558787011",
+      "https://place.map.kakao.com/2118164227"
+    ]
+  },
+  "/지점안내/경기/야탑점/": {
+    "name": "야탑점",
+    "note": "",
+    "road": "양현로 461",
+    "lot": "여수동 581",
+    "source": "https://www.wawacenter.com/center/355",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/1762338012",
+      "https://place.map.kakao.com/828176050"
+    ]
+  },
+  "/지점안내/경기/평내점/": {
+    "name": "평내점",
+    "note": "출발 전에 도로명과 건물번호를 함께 확인해 주세요.",
+    "road": "경춘로1256번길 9",
+    "lot": "",
+    "source": "https://www.wawacenter.com/center/312",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/492174874",
+      "https://place.map.kakao.com/1474348258"
+    ]
+  },
+  "/지점안내/경기/퇴계원점/": {
+    "name": "퇴계원점",
+    "note": "토요일 상담을 원하시면 출발 전에 상담 가능한 시각과 수업 시작 시각을 따로 확인해 주세요.",
+    "road": "퇴계원로 29",
+    "lot": "퇴계원리 290-9",
+    "source": "https://www.wawacenter.com/center/487",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/1886847428",
+      "https://place.map.kakao.com/1421396644"
+    ]
+  },
+  "/지점안내/경기/목감점/": {
+    "name": "목감점",
+    "note": "",
+    "road": "수풀안길 14-23",
+    "lot": "조남동 712-3",
+    "source": "https://www.wawacenter.com/center/434",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/1080491716",
+      "https://place.map.kakao.com/1741832282"
+    ]
+  },
+  "/지점안내/경기/장기점/": {
+    "name": "장기점",
+    "note": "김포 장기점은 한강메트로 5층입니다. 지도에서 김포학원으로도 표시되니 방문 전 건물 입구를 확인하세요."
+  },
+  "/지점안내/강원/원주시청점/": {
+    "name": "원주시청점",
+    "note": "",
+    "road": "시청로 22",
+    "lot": "무실동 1720-6",
+    "source": "https://www.wawacenter.com/center/352",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/1528273846",
+      "https://place.map.kakao.com/1457025572"
+    ]
+  },
+  "/지점안내/경기/후곡점/": {
+    "name": "후곡점",
+    "note": "",
+    "road": "일산로 511",
+    "lot": "일산동 1088-5",
+    "source": "https://www.wawacenter.com/center/409",
+    "places": [
+      "https://map.naver.com/p/search/%EC%99%80%EC%99%80%ED%95%99%EC%8A%B5%EC%BD%94%EC%B9%AD%EC%84%BC%ED%84%B0/place/1131749332",
+      "https://place.map.kakao.com/92121482"
+    ]
+  }
+}
