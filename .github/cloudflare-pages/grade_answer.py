@@ -105,4 +105,5 @@ def publish(output):
         assert re.findall(r'<loc>([^<]*)</loc>',new)==re.findall(r'<loc>([^<]*)</loc>',raw)
         if new!=raw:f.write_bytes(new.encode())
     print('Checked grade guidance',len(paths))
-
+    from study_paths import publish as publish_study_paths
+    publish_study_paths(output)
