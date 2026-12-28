@@ -80,6 +80,8 @@ class Register:
 def publish(output):
     from local_facts import dates
     from family_focus import Focus
+    from place_guide import PlaceGuide
+    places=PlaceGuide()
     config=Register()
     focus=Focus()
     files=[output/'sitemap.xml',*sorted((output/'sitemaps').glob('*.xml'))]
@@ -91,7 +93,12 @@ def publish(output):
         file=output/path.lstrip('/')/'index.html'
         raw=file.read_bytes().decode('utf8')
         revised,_=config.revise(path,raw)
-        file.write_bytes(focus.apply(path,revised).encode())
+        file.write_bytes(places.apply(path,focus.apply(path,revised)).encode())
+    for path in places.hubs:
+        assert path in urls and path not in paths and path.startswith('/') and '..' not in path.split('/')
+        file=output/path.lstrip('/')/'index.html'
+        file.write_bytes(places.apply(path,file.read_bytes().decode('utf8')).encode())
+    paths.update(places.hubs)
     for f in files:
         raw=f.read_bytes().decode('utf8')
         new=dates(raw,paths,'2026-12-28')
