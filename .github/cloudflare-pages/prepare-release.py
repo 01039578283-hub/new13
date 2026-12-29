@@ -213,6 +213,8 @@ def main():
     publish_choices(output)
     from grade_answer import publish as publish_grades
     publish_grades(output)
+    from family_path import publish as publish_family_paths
+    publish_family_paths(output)
     print(f"Verified {urls:,} sitemap URLs and {len(assets):,} release files.")
 
 
