@@ -66,3 +66,5 @@ def publish(output):
     if updated != xml:
         file.write_bytes(updated.encode())
     print('Checked location and subject guidance', len(changed))
+    from study_routes import publish as publish_study_routes
+    publish_study_routes(output)
